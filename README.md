@@ -134,6 +134,14 @@ FIREWORKS_API_KEY=
 LUMA_API_KEY=
 ```
 
+##### 5.5) v0 Toolkit
+
+For a single designer, set `V0_API_KEY` to a [v0 Platform API key](https://v0.app/docs/api/v1/quickstart) and `V0_USER_ID` to that person's Toolkit `User.id` from your database. Keep both settings on the server. Use a key for the same person's v0 account so they can open its private chats. Restart the app after configuring it.
+
+Enable **v0** and ask for a UI, for example “Design a reading list with a filter for unread books.” Edit the brief in the review card. Only **Create private v0 chat** sends the edited text to [v0](https://v0.app/docs/api/v1/reference/chats/create) and can use credits. Open the returned link to preview and refine the design. Each submission starts a new chat. If confirmation fails, check v0 before resubmitting.
+
+Run the offline tests with `pnpm exec tsx --test src/toolkits/toolkits/v0/create-chat.test.ts`.
+
 ## Development
 
 ### Project Structure
