@@ -58,6 +58,10 @@ const createToolkitsSchema = () => {
   // Web search toolkit
   if (process.env.EXA_API_KEY) toolkitsSchema.EXA_API_KEY = z.string();
 
+  // v0 uses a single designer's account and credit balance.
+  if (process.env.V0_API_KEY) toolkitsSchema.V0_API_KEY = z.string();
+  if (process.env.V0_USER_ID) toolkitsSchema.V0_USER_ID = z.string();
+
   // Mem0 toolkit
   if (process.env.MEM0_API_KEY) toolkitsSchema.MEM0_API_KEY = z.string();
 

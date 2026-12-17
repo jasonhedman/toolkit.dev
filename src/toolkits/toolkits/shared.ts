@@ -26,6 +26,7 @@ import type { VideoTools } from "./video/tools";
 import type { videoParameters } from "./video/base";
 import type { TwitterTools } from "./twitter/tools";
 import type { twitterParameters } from "./twitter/base";
+import type { V0Tools, v0Parameters } from "./v0/base";
 
 export enum Toolkits {
   Exa = "exa",
@@ -42,6 +43,7 @@ export enum Toolkits {
   Etsy = "etsy",
   Video = "video",
   Twitter = "twitter",
+  V0 = "v0",
 }
 
 export type ServerToolkitNames = {
@@ -59,6 +61,7 @@ export type ServerToolkitNames = {
   [Toolkits.Etsy]: EtsyTools;
   [Toolkits.Video]: VideoTools;
   [Toolkits.Twitter]: TwitterTools;
+  [Toolkits.V0]: V0Tools;
 };
 
 export type ServerToolkitParameters = {
@@ -76,4 +79,5 @@ export type ServerToolkitParameters = {
   [Toolkits.Etsy]: typeof etsyParameters.shape;
   [Toolkits.Video]: typeof videoParameters.shape;
   [Toolkits.Twitter]: typeof twitterParameters.shape;
+  [Toolkits.V0]: typeof v0Parameters.shape;
 };
